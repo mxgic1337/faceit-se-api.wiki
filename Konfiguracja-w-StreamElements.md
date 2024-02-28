@@ -1,8 +1,8 @@
 By używać API na czacie poprzez bota [StreamElements](https://streamelements.com), należy utworzyć własną komendę która wyśle zapytanie do API.
 
 Można to zrobić na dwa sposoby:
-- [Poprzez czat (najszybciej)]()
-- [Poprzez panel]()
+- [Poprzez czat (najszybciej)](#dodawanie-komendy-przez-czat)
+- [Poprzez panel](#dodawanie-komendy-przez-panel)
 
 # Dodawanie komendy przez czat
 Wejdź na swój czat i wpisz tą komendę:
