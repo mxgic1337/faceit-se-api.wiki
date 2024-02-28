@@ -18,5 +18,8 @@ W polu **Response type** wpisz to:
 ```
 @${sender}, Statystyki gracza ${pathescape ${1} | <Twój nick z FACEIT>}: $(customapi. 'fc.mxgic1337.xyz/stats/${pathescape ${1} | <Twój nick z FACEIT>}'
 ```
+
 > [!NOTE]  
 > Pamiętaj by zamienić **<Twój nick z FACEIT>** na swój nick z FACEIT.
+
+![Zrzut ekranu z panelu](https://i.imgur.com/qGOJakZ.png)
