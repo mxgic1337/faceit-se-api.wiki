@@ -4,6 +4,10 @@ Można to zrobić na dwa sposoby:
 - [Poprzez czat (najszybciej)](#dodawanie-komendy-przez-czat)
 - [Poprzez panel](#dodawanie-komendy-przez-panel)
 
+
+***
+
+
 # Dodawanie komendy przez czat
 Wejdź na swój czat i wpisz tą komendę:
 ```
@@ -23,3 +27,26 @@ W polu **Response type** wpisz to:
 > Pamiętaj by zamienić **<Twój nick z FACEIT>** na swój nick z FACEIT.
 
 ![Zrzut ekranu z panelu](https://i.imgur.com/qGOJakZ.png)
+
+# Zmiana formatu wiadomości
+
+## Konfiguracja
+Jeżeli chcesz zmienić format wiadomości, możesz to zrobić dodając parametr `format`.
+
+Przykładowo, jeżeli chcesz ustawić by wiadomość wyglądała tak: `Poziom 4, 1000 ELO, Wygrane: 0, Przegrane: 0`, to do końca adresu dodajemy parametr `?format=Poziom $lvl, $elo ELO, Wygrane: $wins, Przegrane: $losses`.
+
+```
+Statystyki gracza ${pathescape ${1} | <Twój nick z FACEIT>}: $(customapi. 'fc.mxgic1337.xyz/stats/${pathescape ${1} | <Twój nick z FACEIT>}?format=Poziom $lvl, $elo ELO, Wygrane: $wins, Przegrane: $losses')
+```
+
+## Dostępne zmienne
+- **$elo** - Punkty ELO gracza
+- **$lvl** - Poziom FACEIT gracza
+- **$wins** - Wygrane mecze
+- **$losses** - Przegrane mecze
+
+> [!IMPORTANT]  
+> Dane meczów są "z tego dnia", to znaczy że po północy mecze się resetują. API zbiera maksymalnie 50 meczów.
+
+> [!NOTE]  
+> Jeżeli mecz rozpocznie się jednego dnia a skończy drugiego, to nie doliczy się on do bilansu.
