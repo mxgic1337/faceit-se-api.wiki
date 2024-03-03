@@ -1,2 +1,2 @@
 # Witaj!
-Witaj na stronie głównej Wiki projektu FACEIT Stats API!
+Witaj na stronie głównej Wiki projektu FACEIT StreamElements API!
