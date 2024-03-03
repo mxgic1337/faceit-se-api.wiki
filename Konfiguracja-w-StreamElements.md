@@ -17,8 +17,7 @@ Wejdź na swój czat i wpisz tą komendę:
 > Pamiętaj by zamienić **<Twój nick z FACEIT>** na swój nick z FACEIT.
 
 # Dodawanie komendy przez panel
-Wejdź do panelu StreamElements po czym kliknij [Chatbot > Chat commands > Custom commands](https://streamelements.com/dashboard/bot/commands/custom).
-W polu **Response type** wpisz to:
+Wejdź do panelu StreamElements po czym kliknij [Chatbot > Chat commands > Custom commands](https://streamelements.com/dashboard/bot/commands/custom) i utwórz nową komendę. W polu **Response type** wpisz:
 ```
 @${sender}, Statystyki gracza ${pathescape ${1} | <Twój nick z FACEIT>}: $(customapi. 'fc.mxgic1337.xyz/stats/${pathescape ${1} | <Twój nick z FACEIT>}'
 ```
