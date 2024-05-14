@@ -41,11 +41,12 @@ Statystyki gracza ${pathescape ${1} | <Twój nick z FACEIT>}: $(customapi. 'fc.m
 ## Dostępne zmienne
 - **$elo** - Punkty ELO gracza
 - **$lvl** - Poziom FACEIT gracza
+- **$diff** - Różnica ELO gracza (zdobyte/stracone elo)
 - **$wins** - Wygrane mecze
 - **$losses** - Przegrane mecze
 
 > [!IMPORTANT]  
-> Dane meczów są "z tego dnia", to znaczy że po północy mecze się resetują. API zbiera maksymalnie 50 meczów.
+> Dane meczów są "z tego dnia", to znaczy że po północy mecze się resetują. API zbiera maksymalnie 100 meczów.
 
 > [!NOTE]  
 > Jeżeli mecz rozpocznie się jednego dnia a skończy drugiego, to nie doliczy się on do bilansu.
