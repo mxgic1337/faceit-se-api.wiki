@@ -9,6 +9,10 @@ Można to zrobić na dwa sposoby:
 
 
 # Dodawanie komendy przez czat
+
+> [!NOTE]  
+> Jeżeli dodajesz tą komendę jako moderator, komenda !command musi mieć ustawione uprawnienia na Moderator. (Domyślnie uprawnienia są ustawione na Super Moderator)
+
 Wejdź na swój czat i wpisz tą komendę:
 ```
 !cmd add elo @${sender}, Statystyki gracza ${pathescape ${1} | <Twój nick z FACEIT>}: $(customapi. 'fc.mxgic1337.xyz/stats/${pathescape ${1} | <Twój nick z FACEIT>}')
